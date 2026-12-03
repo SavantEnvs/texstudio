@@ -1,0 +1,10 @@
+{
+"formatVersion": 2,
+"name": "Greet",
+"tag": ["%SCRIPT", "editor.write(\"hello %|world\")"],
+"description": ["d"],
+"abbrev": "hw",
+"trigger": "(?language:latex)(?<=\\s)%",
+"menu": "",
+"shortcut": "Ctrl+Shift+H"
+}

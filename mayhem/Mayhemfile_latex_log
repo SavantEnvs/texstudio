@@ -1,0 +1,11 @@
+project: savantenvs/texstudio
+target: latex-log
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/latex-log/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_latex_log
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

@@ -1,0 +1,14 @@
+bibtex.loaded	1
+bibtex.ids	knuth84,lamport94,nope
+encoding.magic	ISO-8859-1
+encoding.inputenc	ISO-8859-1
+encoding.bom	null
+tex.lines	9
+cwl.requires	graphicx.cwl
+cwl.classes	normal
+cwl.commands	\bar,\begin{myenv},\end{myenv},\foo
+macro.ok	1
+macro.name	Greet
+macro.tag	hello %|world
+macro.abbrev	hw
+sty.cwl	#include:xcolor | \baz{arg1}#S | \begin{myenv}#S | \end{myenv}#S | \foo[opt]{arg1}#S | \foo{arg1}#S | \themycnt#S | \xcmd#S | \xcmd*#S

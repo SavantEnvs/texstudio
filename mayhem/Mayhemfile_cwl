@@ -1,0 +1,12 @@
+project: savantenvs/texstudio
+target: cwl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cwl/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_cwl
+    libfuzzer: true
+    timeout: 10
+    max_length: 65536  # seeds reach 15414 B (latex-document.cwl); Mayhem's 8192 B default would cut them
+    env:
+      QT_QPA_PLATFORM: offscreen

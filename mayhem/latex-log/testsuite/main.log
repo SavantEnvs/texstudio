@@ -1,0 +1,20 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex)
+(./main.tex
+LaTeX2e <2022-11-01> patch level 1
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+! Undefined control sequence.
+l.5 \foo
+        {bar}
+LaTeX Warning: Reference `sec:x' on page 1 undefined on input line 7.
+Overfull \hbox (12.0pt too wide) in paragraph at lines 9--10
+[]\OT1/cmr/m/n/10 text
+Underfull \vbox (badness 10000) has occurred while \output is active []
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 12.
+! LaTeX Error: Environment foo undefined.
+See the LaTeX manual or LaTeX Companion for explanation.
+l.14 \begin{foo}
+[1] (./main.aux) )
+Output written on main.pdf (1 page, 12345 bytes).

@@ -1,0 +1,11 @@
+project: savantenvs/texstudio
+target: usermacro
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/usermacro/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_usermacro
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

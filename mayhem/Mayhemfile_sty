@@ -1,0 +1,11 @@
+project: savantenvs/texstudio
+target: sty
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sty/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_sty
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

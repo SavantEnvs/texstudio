@@ -1,0 +1,11 @@
+project: savantenvs/texstudio
+target: bibtex
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bibtex/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_bibtex
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

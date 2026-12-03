@@ -1,0 +1,17 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sample}[2024/01/01 sample]
+\RequirePackage{xcolor}
+\RequirePackage[utf8]{inputenc}
+\newcommand{\foo}[2][x]{#1 #2}
+\renewcommand*\bar{bar}
+\def\baz#1#2{#1#2}
+\let\qux\relax
+\newenvironment{myenv}[1]{\begin{center}#1}{\end{center}}
+\NewDocumentCommand{\xcmd}{s o m D<>{d} +m}{}
+\NewDocumentEnvironment{xenv}{O{a} m}{}{}
+\newlength{\mylen}
+\newcounter{mycnt}
+\DeclareMathSymbol{\mysym}{\mathord}{letters}{"3B}
+\DeclareRobustCommand{\rob}[1]{#1}
+\input{other}
+\endinput

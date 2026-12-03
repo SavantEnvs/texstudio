@@ -1,0 +1,4 @@
+build-fuzz/
+out/
+/fuzz_*
+/txs_oracle

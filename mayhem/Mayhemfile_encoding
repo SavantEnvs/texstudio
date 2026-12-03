@@ -1,0 +1,11 @@
+project: savantenvs/texstudio
+target: encoding
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/encoding/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_encoding
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen
